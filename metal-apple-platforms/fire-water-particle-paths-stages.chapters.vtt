@@ -1,0 +1,32 @@
+WEBVTT
+
+NOTE fire-water-particle-paths-stages.mp4, 22.6 s. Each cue is a stage, from where it starts to where the next starts.
+Its identifier gives its hold: the moment the step has finished building.
+
+1 hold=1.4
+00:00:00.000 --> 00:00:03.800
+A point around a circle
+
+2 hold=5.8
+00:00:03.800 --> 00:00:07.400
+The first wobble
+
+3 hold=9.0
+00:00:07.400 --> 00:00:10.800
+The second wobble
+
+4 hold=12.2
+00:00:10.800 --> 00:00:13.000
+The path it traces
+
+5 hold=15.9
+00:00:13.000 --> 00:00:16.800
+Forty-five points, up close
+
+6 hold=19.1
+00:00:16.800 --> 00:00:19.300
+Water, fire's mirror image
+
+7 hold=21.0
+00:00:19.300 --> 00:00:22.600
+The glow

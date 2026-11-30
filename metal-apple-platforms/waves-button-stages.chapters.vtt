@@ -1,0 +1,52 @@
+WEBVTT
+
+NOTE waves-button-stages.mp4, 29.2 s. Each cue is a stage, from where it starts to where the next starts.
+Its identifier gives its hold: the moment the step has finished building.
+
+1 hold=0.5
+00:00:00.000 --> 00:00:01.200
+The button
+
+2 hold=2.8
+00:00:01.200 --> 00:00:03.800
+One pixel
+
+3 hold=6.5
+00:00:03.800 --> 00:00:06.700
+Its column, and the two waves
+
+4 hold=8.0
+00:00:06.700 --> 00:00:08.600
+Its distance to each wave
+
+5 hold=9.4
+00:00:08.600 --> 00:00:10.200
+Its brightness
+
+6 hold=12.0
+00:00:10.200 --> 00:00:12.800
+Its color
+
+7 hold=16.1
+00:00:12.800 --> 00:00:16.200
+Along its column
+
+8 hold=17.8
+00:00:16.200 --> 00:00:17.800
+Every pixel at once
+
+9 hold=18.9
+00:00:17.800 --> 00:00:21.400
+The clock starts
+
+10 hold=23.1
+00:00:21.400 --> 00:00:24.400
+A tap: down to one dim line
+
+11 hold=25.5
+00:00:24.400 --> 00:00:27.000
+A tap: back to full height
+
+12 hold=28.1
+00:00:27.000 --> 00:00:29.200
+A tap: down again

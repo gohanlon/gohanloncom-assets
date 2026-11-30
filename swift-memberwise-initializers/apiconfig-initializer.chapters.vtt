@@ -1,0 +1,32 @@
+WEBVTT
+
+NOTE apiconfig-initializer.mp4, 15.0 s. Each cue is a stage, from where it starts to where the next starts.
+Its identifier gives its hold: the moment the step has finished building.
+
+1 hold=0.6
+00:00:00.000 --> 00:00:00.800
+APIConfig, annotated
+
+2 hold=2.1
+00:00:00.800 --> 00:00:02.400
+A public initializer
+
+3 hold=3.8
+00:00:02.400 --> 00:00:04.300
+endpoint
+
+4 hold=6.6
+00:00:04.300 --> 00:00:07.000
+timeout defaults to 30
+
+5 hold=9.3
+00:00:07.000 --> 00:00:09.500
+apiKey, public though private
+
+6 hold=10.8
+00:00:09.500 --> 00:00:11.300
+cachedResponses is left out
+
+7 hold=11.3
+00:00:11.300 --> 00:00:15.000
+The initializer, finished

@@ -1,0 +1,48 @@
+WEBVTT
+
+NOTE fire-water-visionos-stages.mp4, 36.6 s. Each cue is a stage, from where it starts to where the next starts.
+Its identifier gives its hold: the moment the step has finished building.
+
+1 hold=1.9
+00:00:00.000 --> 00:00:02.800
+On a screen: a pixel and a particle
+
+2 hold=5.4
+00:00:02.800 --> 00:00:05.400
+One eye's view
+
+3 hold=7.0
+00:00:05.400 --> 00:00:07.400
+A line of sight
+
+4 hold=11.2
+00:00:07.400 --> 00:00:11.800
+Sweeping the pixel
+
+5 hold=14.2
+00:00:11.800 --> 00:00:15.000
+The second eye
+
+6 hold=17.0
+00:00:15.000 --> 00:00:17.800
+Along both lines of sight
+
+7 hold=20.8
+00:00:17.800 --> 00:00:21.400
+The loop in front of you
+
+8 hold=23.6
+00:00:21.400 --> 00:00:24.000
+The third axis
+
+9 hold=25.2
+00:00:24.000 --> 00:00:27.000
+Water, mirrored through the center
+
+10 hold=30.2
+00:00:27.000 --> 00:00:30.600
+Ninety beads
+
+11 hold=33.9
+00:00:30.600 --> 00:00:36.600
+The glow, as one eye sees it

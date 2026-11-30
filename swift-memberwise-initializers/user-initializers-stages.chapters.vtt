@@ -1,0 +1,40 @@
+WEBVTT
+
+NOTE user-initializers-stages.mp4, 36.1 s. Each cue is a stage, from where it starts to where the next starts.
+Its identifier gives its hold: the moment the step has finished building.
+
+1 hold=0.6
+00:00:00.000 --> 00:00:02.400
+User, as written
+
+2 hold=3.6
+00:00:02.400 --> 00:00:04.400
+id becomes a parameter
+
+3 hold=5.8
+00:00:04.400 --> 00:00:06.400
+joined is left out
+
+4 hold=7.6
+00:00:06.400 --> 00:00:08.400
+name becomes a parameter
+
+5 hold=10.6
+00:00:08.400 --> 00:00:11.400
+nickname defaults to nil
+
+6 hold=14.7
+00:00:11.400 --> 00:00:15.400
+lastSeen makes it private
+
+7 hold=19.4
+00:00:15.400 --> 00:00:20.900
+The struct's public is ignored
+
+8 hold=24.1
+00:00:20.900 --> 00:00:25.700
+Swift 6.4 adds a second initializer
+
+9 hold=32.4
+00:00:25.700 --> 00:00:36.100
+Your own init removes both
